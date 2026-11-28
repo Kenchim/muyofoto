@@ -21,7 +21,7 @@ export default function About() {
             <FotoCap
             url="../now.jpg"
             alt="Japan"
-            caption="Shooting in Nagoya (September 2026)" 
+            caption="Shooting in Gifu (November 2026)" 
             />
             <p className="pb-20"></p>
     </div>
